@@ -104,4 +104,11 @@ export const languages = [
         translator: "tyrael-z",
         translatorUrl: "https://github.com/tyrael-z",
     },
+    {
+        name: "日本語",
+        code: "ja",
+        flagCode: "1f1ef-1f1f5",
+        translator: "zaichu",
+        translatorUrl: "https://github.com/zaichu",
+    },
 ];
